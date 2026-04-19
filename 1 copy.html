@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function getArrayMax(arr=[]){
+        //     let max = arr[0];
+        //     let min =arr[0];
+        //     for(let i = 1;i<arr.length;i++){
+        //         if(arr[i]>max){
+        //             max = arr[i];
+        //         }
+        //         if(arr[i]<min){
+        //             min = arr[i];
+        //         }
+        //     }
+        //     return [max, min]
+        // }
+        // let re =getArrayMax([1,5,9,8,6,10]);
+        // console.log(`数组的最大值是：${re[0]}`);
+        // console.log(`数组的最小值是：${re[1]}`);
+
+        //立即执行函数(第一种写法)
+//         (function(x,y){
+// console.log(x+y);
+
+//         })(1,2);
+//         //第二种写法
+//         ((function(x,y){
+//             console.log(x+y);
+//         })(1,2));
+// let time =prompt('请输入秒数：');
+// function getTime(t){
+//     let h = parseInt(t / 60 / 60 % 24)
+// let m = parseInt(t / 60 % 60)
+// let s = parseInt(t % 60)
+// h=h<10? '0' + h : h;
+// m=m<10? '0' + m : m;          
+// s=s<10?'0' + s : s;
+// // console.log(h,m,s)
+// return `转换完毕之后是${h}时${m}分${s}秒`
+
+// }
+// let str = getTime(time  )
+// console.log(str);
+// function fn(x,y){
+//     x=x || 0
+//     y=y || 0
+//     conso le.log(x+y);
+    
+// }
+// fn(1,2)
+// fn()
+// let obj = {
+//     uname:'刘德华',
+//     'u-name':'小刘'
+// }
+// console.log(obj.uname);
+// console.log(obj['u-name']);
+// let obj = {
+//     uname:'刘德华',
+//     //方法
+//     song:function(x,y){
+//         console.log('冰雨');
+//         console.log(x+y);
+//     },
+//     dance:function(x,y){
+//         console.log('跳舞');
+//         console.log(x+y);
+//     }
+// }
+// //方法的调用
+// obj.song(1,2);
+// obj.dance(3,4);
+// let obj={
+//     uname:'刘德华',
+//     age:18,
+//     gender:'男'
+// }
+// for(let k in obj){
+//     console.log(k);
+//     console.log(obj[k]);
+    
+// }
+// let students = [
+//   { name: '小明', age: 18, gender: '男', hometown: '河北省' },
+//   { name: '小红', age: 19, gender: '女', hometown: '河南省' },
+//   { name: '小刚', age: 17, gender: '男', hometown: '山西省' },
+//   { name: '小丽', age: 18, gender: '女', hometown: '山东省' }
+// ]
+// for (let i =0;i<students.length;i++){
+//     console.log(students[i].name); 
+    
+// }
+//0-10之间的整数
+// console.log(Math.floor(Math.random()*10+1));
+
+// let arr = ['red', 'green', 'blue', 'yellow', 'pink'];
+// let random = Math.floor(Math.random()*arr.length);
+// console.log(arr[random]);
+
+// let arr = ['赵云', '关羽', '张飞', '刘备', '诸葛亮'];
+// let random = Math.floor(Math.random()*arr.length);
+// console.log(arr[random]);
+// //3.splice(起始位置，删除几个)
+// arr.splice(random,1);
+// console.log(arr);
+
+
+
+
+// let random = Math.floor(Math.random()*10 + 1);
+// while(true){
+// let num = +prompt('请输入一个1-10之间的整数：')
+// if(num > random){
+//     console.log('你猜大了');
+// } else if(num < random){ 
+//     console.log('你猜小了');
+// } else{
+//     console.log('恭喜你猜对了');
+//     break;
+// }
+// }
+//     
+
+//随机生成一个数字，取到N~M之间的整数
+//   
+
+// let random = Math.floor(Math.random() * 10) + 1;
+// let flag=true;//开关变量
+// for(let i = 1;i <=3;i++){
+//     let num = +prompt('请输入一个1-10之间的整数：')
+//     if(num > random){
+//         console.log('你猜大了');
+//     } else if(num < random){ 
+//         console.log('你猜小了');
+//     } else{
+//         flag=false;
+//         console.log('恭喜你猜对了');
+//         break;
+//     }
+// if(flag){
+//     alert('游戏结束，正确答案是：' + random);
+// }
+// }
+//1.自定义一个随机颜色函数，参数flag是一个布尔值，如果flag为true，则返回一个随机的十六进制颜色值；如果flag为false，则返回一个随机的rgb颜色值。
+function getRandomColor(flag=true){
+
+    // 3.如果是true，则返回#ffffff
+    if (flag){
+        let str="#"
+        let arr = ['0','1','2','3','4','5','6','7','8','9','a','b','c','d','e','f'];
+        for(let i = 1;i<=6;i++)
+        {
+            //random是数组的索引号，随机的
+            let random = Math.floor(Math.random()*arr.length)
+            str += arr[random];
+        }  
+        return str;
+
+    } else{
+        // 4.如果是false，则返回rgb(255,255,255)
+        let r = Math.floor(Math.random()*256);
+        let g = Math.floor(Math.random()*256);      
+        let b = Math.floor(Math.random()*256);
+        return `rgb(${r},${g},${b})`
+    }
+}
+
+//2.调用函数
+console.log(getRandomColor(false));
+console.log(getRandomColor(true));
+    </script>
+</body>
+</html>

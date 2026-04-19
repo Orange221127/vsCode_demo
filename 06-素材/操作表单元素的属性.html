@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <input type="text" value="电脑"> -->
+     <input type="checkbox">
+     <button>按钮</button>
+    <script>
+        //1.获取元素
+        // const uname = document.querySelector('input');
+        //2.获取值 获取表单里面的值用的 表单.value
+        // console.log(uname.value); 
+        //3.设置表单的值
+        // uname.value = '手机';
+        // console.log(uname.type);
+        // uname.type = 'password';
+        //1.获取
+        const ipt = document.querySelector('input');
+        console.log(ipt.checked); //默认false 只接受布尔值
+        ipt.checked = true;
+
+        //1.获取
+        const button =document.querySelector('button');
+        console.log(button.disabled);//默认false 只接受布尔值
+        button.disabled = true;
+        
+    </script>
+</body>
+</html>

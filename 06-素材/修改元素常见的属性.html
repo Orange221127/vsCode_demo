@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="./images/1.webp" alt="">
+    <script>
+        // // 1.获取图片元素
+        // const img = document.querySelector('img');
+        // //2.修改图片对象的属性
+        // img.src = './images/2.webp';
+        // img.title = '这是第二张图片';
+
+
+        //取到N~M之间的随机整数
+        function getRandomInt(N, M) {
+            return Math.floor(Math.random() * (M - N + 1)) + N;
+        }
+        //1.获取图片对象
+        const img = document.querySelector('img');
+        //2.随机得到序号
+        const randomIndex = getRandomInt(1, 6);
+        //3.更换路径
+        img.src = `./images/${randomIndex}.webp`;
+    </script>
+</body>
+</html>

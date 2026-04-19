@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            color:red;
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            margin:100px auto;
+            padding:10px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">Hello, World!</div>
+    <script>
+        //1.获取元素
+        const div = document.querySelector('.nav');
+        //2.修改元素的内容(会覆盖 如果不想覆盖 就用空格空开)
+div.className = 'nav box';
+    </script>
+</body>
+</html>
